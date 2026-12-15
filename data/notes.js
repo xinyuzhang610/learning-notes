@@ -164,6 +164,17 @@ window.NOTES = {
       pitfall: ['只加功能不留维护：_curate 3.2MB、__pycache__、10MB 预览图越积越多', 'cron 太密 = 资源浪费 + 抓取压力'],
       next: ['每周看一眼 maintenance_log，按提示处理 ⚠️ 项'],
     },
+    {
+      id: 'gh-4', project: 'github', date: '2026-12-15', title: '借鉴：手写风 × 间隔复习 × 打卡',
+      learned: [
+        'Anki（★33.5k）/ ts-fsrs：间隔重复对抗遗忘 → 笔记加「记得 / 忘了」自动排下次复习',
+        'Loop Habit Tracker（★10.5k）/ Habitica（★14.4k）：打卡 → 手账页（刷题数 / 时长 / 连续天数）',
+        'bullet journal（★223）+ handwritten.js（★1.9k）+ rnote（★12k）：手写笔记有市场，手账格式可抄',
+        '算法可视化（★49.7k）/ 代码随想录（★62.9k）→ 收进 CSP 备考资料',
+      ],
+      pitfall: ['别把功能堆满：一次只借一个核心机制，先跑起来'],
+      next: ['每天把到期的笔记复习掉；刷题当天打卡'],
+    },
   ],
   template: {
     title: '标题（一句话说清学到了什么）',

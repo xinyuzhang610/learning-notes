@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手账打卡 · 学习笔记</title>
+<meta name="description" content="手写风打卡：今日刷题、学习时长、英语口语、项目推进，连续天数与近 14 天热力格。">
+<meta name="theme-color" content="#6b5b95">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">笔</span><span>学习笔记</span></a>
+    <nav class="nav">
+      <a class="nav-link" href="index.html">笔记</a>
+      <a class="nav-link" href="plan.html">跨保计划</a>
+      <a class="nav-link on" href="checkin.html">手账打卡</a>
+    </nav>
+    <span class="topbar-tag" id="streakTag"></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-tape"></div>
+    <h1>手账打卡 <span class="hl">每天一点</span></h1>
+    <p class="sub">借鉴 Loop Habit Tracker / Habitica 的打卡思路：<b>刷题数、学习时长、英语口语、项目推进</b>——不用卷，只要不断。</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>今日打卡</h2><span class="sub" id="todayLabel"></span></div>
+    <div class="card">
+      <div class="ci-row">
+        <label>今日刷题</label>
+        <div class="ci-ctrl">
+          <button type="button" data-q="-1" aria-label="减一题">−</button>
+          <b id="qNum">0</b>
+          <button type="button" data-q="1" aria-label="加一题">+</button>
+          <span class="tip">题（LeetCode / CSP 真题）</span>
+        </div>
+      </div>
+      <div class="ci-row">
+        <label>学习时长</label>
+        <div class="ci-ctrl">
+          <button type="button" data-m="-15">−15</button>
+          <b id="minNum">0</b>
+          <button type="button" data-m="15">+15</button>
+          <span class="tip">分钟</span>
+        </div>
+      </div>
+      <div class="ci-row"><label>英语口语</label><input type="checkbox" id="ciOral"><span class="tip">练一次 1 分钟英文自我介绍/科研陈述</span></div>
+      <div class="ci-row"><label>项目推进</label><input type="checkbox" id="ciProj"><span class="tip">「教育 + AI」项目 / 笔记 / 站点</span></div>
+      <div class="ci-row"><label>今日备注</label><input type="text" id="ciMemo" placeholder="今天学了什么、卡在哪…"></div>
+      <div class="btn-row" style="margin-top:10px"><span class="small" style="color:var(--muted);font-size:13px" id="saveTip">自动保存到本机浏览器</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>最近 14 天</h2><span class="sub">颜色越深 = 当天越充实</span></div>
+    <div class="ci-grid" id="grid"></div>
+    <div class="ci-stats" id="ciStats"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>本月明细</h2><span class="sub">每天一行</span></div>
+    <div id="monthList"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>手账打卡 · 手写风笔记 · <a href="index.html">← 返回笔记</a></span>
+    <span>参考：Loop Habit Tracker（★10.5k）· Habitica（★14.4k）· bullet journal（★223）</span>
+  </div>
+</footer>
+
+<script src="data/notes.js"></script>
+<script src="assets/checkin.js"></script>
+</body>
+</html>
