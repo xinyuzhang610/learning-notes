@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习笔记 · 项目复盘</title>
+<meta name="description" content="从每个项目里学到了什么、踩了什么坑、下一步做什么的手写风笔记。">
+<meta name="theme-color" content="#6b5b95">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><span class="brand-mark">笔</span><span>学习笔记</span></a>
+    <nav class="nav" id="projTabs"></nav>
+    <span class="topbar-tag" id="modeTag">数据即 JS · 离线可用</span>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero">
+    <div class="hero-tape"></div>
+    <h1>项目复盘 <span class="hl">手写笔记</span></h1>
+    <p class="sub">从每个项目里「<b>学到了什么</b> / <b>踩了什么坑</b> / <b>下一步</b>」——写给自己，以后翻起来方便。</p>
+    <div class="hero-meta">
+      <span id="statLine"></span>
+      <span class="spacer"></span>
+      <button class="btn btn-sm" id="btnReview">🎲 随机复习</button>
+      <input type="search" id="q" placeholder="搜索笔记 / 关键词…">
+    </div>
+  </section>
+
+  <div id="reviewBox"></div>
+  <div id="notesRoot"></div>
+
+  <section class="section template-sec">
+    <div class="section-head">
+      <h2>新笔记模板</h2>
+      <span class="sub">在 data/notes.js 的 notes 数组里加一条即可（id 唯一）</span>
+      <button class="btn btn-sm" id="btnCopyTpl">复制模板</button>
+    </div>
+    <pre class="tpl" id="tplBox"></pre>
+    <p class="hint">建议每条只写 <b>3—5 条</b>：学到了什么、踩了什么坑、下一步做什么。写完用「随机复习」抽到自己，能一句话讲出来才算真的学会。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>学习笔记 · 手写风 · 开源参考：rough.js（手绘）· Excalidraw（手绘白板）· Logseq / AFFiNE（笔记）</span>
+    <span id="updated"></span>
+  </div>
+</footer>
+
+<script src="assets/lib/rough.js"></script>
+<script src="data/notes.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
