@@ -154,6 +154,16 @@ window.NOTES = {
       pitfall: ['只记不看 = 白记'],
       next: ['每天抽 1 条，30 秒讲给自己听'],
     },
+    {
+      id: 'mt-3', project: 'method', date: '2026-12-15', title: '每日维护：清理也是功能',
+      learned: [
+        '每天自动清理 __pycache__ / 临时目录 / 日志瘦身，产物过期才重建',
+        'Actions 从每 2 小时改成每 3 小时，抓取只在 UTC 00/12 点跑——省资源',
+        '每日定时任务里顺带跑维护：清理 → 刷新 → 状态汇报（auto/build 日志）',
+      ],
+      pitfall: ['只加功能不留维护：_curate 3.2MB、__pycache__、10MB 预览图越积越多', 'cron 太密 = 资源浪费 + 抓取压力'],
+      next: ['每周看一眼 maintenance_log，按提示处理 ⚠️ 项'],
+    },
   ],
   template: {
     title: '标题（一句话说清学到了什么）',
