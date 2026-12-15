@@ -133,3 +133,18 @@ footer { margin-top: 30px; padding: 20px 0 36px; border-top: 1px dashed var(--li
   .hero-meta { align-items: stretch; }
   .spacer { display: none; }
 }
+
+/* ---- 计划页 ---- */
+.nav-link { font-size: 15px; padding: 4px 11px; border-radius: 999px; color: var(--ink2); border: none; text-decoration: none; }
+.nav-link:hover { background: rgba(107,91,149,.1); }
+.nav-link.on { border: 1.5px solid var(--pen-purple); color: var(--pen-purple); background: rgba(107,91,149,.1); }
+.checklist { list-style: none; padding: 0; margin: 0; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.checklist li:last-child { border-bottom: none; }
+.checklist input { margin-top: 6px; width: 16px; height: 16px; accent-color: var(--pen-purple); flex: 0 0 auto; }
+.checklist li.done .item-main { text-decoration: line-through; color: var(--muted); }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 15px; background: #fffdf9; }
+.table-wrap th, .table-wrap td { border-bottom: 1px dashed var(--line); padding: 8px 8px; text-align: left; vertical-align: top; }
+.table-wrap th { color: var(--muted); font-weight: 700; font-size: 13.5px; }
+.table-wrap { border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; }
+.section { margin-top: 30px; }
